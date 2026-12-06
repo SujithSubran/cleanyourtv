@@ -2800,8 +2800,8 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         } else {
             if (hour < 5) res = R.string.good_night;
             else if (hour < 12) res = R.string.good_morning;
-            else if (hour < 17) res = R.string.good_afternoon;
-            else if (hour < 22) res = R.string.good_evening;
+            else if (hour < 16) res = R.string.good_afternoon;
+            else if (hour < 19) res = R.string.good_evening;
             else res = R.string.good_night;
         }
         String festiveGreeting = festive ? festival.greetingText(getResources()) : "";
