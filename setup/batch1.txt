@@ -1,0 +1,15 @@
+# Sony BRAVIA VU31 (Google TV 14, UKR1.240726.001), batch 1: Sony promos/demo/help and Google leftovers
+com.sony.dtv.promos
+com.sony.dtv.sonyselect
+com.sony.dtv.sonytab
+com.sony.dtv.multiscreendemo
+com.sony.dtv.smarthelp
+com.sony.dtv.helpguidecontents
+com.google.android.feedback
+com.google.android.play.games
+com.google.android.partnersetup
+com.google.android.onetimeinitializer
+com.google.android.syncadapters.calendar
+com.android.printspooler
+android.autoinstalls.config.google.gtvpai
+com.android.gallery3d

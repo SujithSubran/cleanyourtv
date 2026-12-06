@@ -1,0 +1,2 @@
+# batch 3: setup wizard (check first that it does not own the Wi-Fi network: dumpsys wifi | grep -o 'cname=[^ ]*')
+com.google.android.tungsten.setupwraith

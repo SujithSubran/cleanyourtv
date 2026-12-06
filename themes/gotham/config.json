@@ -1,0 +1,28 @@
+{
+  "background_color": "#05060A",
+  "wallpaper": true,
+  "wallpaper_true_color": true,
+  "wallpaper_rotation_minutes": 30,
+  "wallpaper_order": "sequential",
+  "wallpaper_captions": true,
+  "wallpaper_moods": {
+    "morning": ["01-gotham-last-light.jpg"],
+    "evening": ["01-gotham-last-light.jpg", "02-the-signal.jpg"],
+    "night": ["02-the-signal.jpg", "03-midnight-rain.jpg"]
+  },
+  "greeting_name": "Master Wayne",
+  "show_greeting": true,
+  "header_white": true,
+  "dock_title": false,
+  "dock_glass": true,
+  "dock_opacity": 55,
+  "dock_even_padding": true,
+  "ambient_glow": false,
+  "app_glow": false,
+  "icon_only_buttons": true,
+  "fade_rows": true,
+  "focus_overshoot": false,
+  "home_idle_clock_minutes": 5,
+  "clock_wallpaper": true,
+  "clock_wallpaper_dim": 35
+}

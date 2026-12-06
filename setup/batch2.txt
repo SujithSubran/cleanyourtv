@@ -1,0 +1,7 @@
+# batch 2: ad services, Chromecast, Alexa, Ambient screensaver (screensaver set to com.android.dreams.basic/.Colors first)
+com.android.adservices.api
+com.android.federatedcompute.services
+com.android.ondevicepersonalization.services
+com.google.android.apps.mediashell
+com.sony.dtv.m2.seeds.iot
+com.google.android.apps.tv.dreamx
